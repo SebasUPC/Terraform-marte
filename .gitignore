@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+.venv/
+resultados_prueba/
+Informe_IEEE_Marte.pdf
